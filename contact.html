@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kontakt - Nicola'S prodavnica garderobe na Kneza Mihaila 25">
+    <title>Kontakt - Nicola'S</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="index.html">
+                    <img src="images/logo.png.png" alt="Nicola'S" class="logo" onerror="this.style.display='none'; this.parentElement.innerHTML='Nicola\'S';">
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Početna</a></li>
+                <li><a href="about.html">O nama</a></li>
+                <li><a href="products.html">Proizvodi</a></li>
+                <li><a href="contact.html" class="active">Kontakt</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Kontaktirajte nas</h1>
+            <p>Posetite nas u srcu Beograda</p>
+        </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="contact-content">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h2>Dođite do nas</h2>
+                    <p>Imate pitanja o našoj kolekciji ili trebate savet o stajlingu? Tu smo za vas!</p>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <h3>📍 Adresa</h3>
+                            <p>Kneza Mihaila 25<br>
+                            Beograd, Srbija<br>
+                            11000</p>
+                        </div>
+
+                        <div class="contact-item">
+                            <h3>📧 Email</h3>
+                            <p><a href="mailto:info@nicolas.rs">info@nicolas.rs</a></p>
+                        </div>
+
+                        <div class="contact-item">
+                            <h3>📱 Telefon</h3>
+                            <p>+381 XX XXX XXXX</p>
+                        </div>
+
+                        <div class="contact-item">
+                            <h3>🕒 Radno vreme</h3>
+                            <p>Ponedeljak - Petak: 10:00 - 20:00<br>
+                            Subota: 10:00 - 18:00<br>
+                            Nedelja: 12:00 - 17:00</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-section">
+                    <h2>Pošaljite nam poruku</h2>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Vaše ime *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Vaš email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Broj telefona</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Naslov *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Izaberite temu</option>
+                                <option value="general">Opšte pitanje</option>
+                                <option value="sizing">Pitanje o veličinama</option>
+                                <option value="availability">Dostupnost proizvoda</option>
+                                <option value="styling">Savet o stajlingu</option>
+                                <option value="other">Ostalo</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Vaša poruka *</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Opišite kako možemo da vam pomognemo..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Pošaljite poruku</button>
+                        <div id="formMessage" class="form-message"></div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Location Section -->
+            <div class="location-section">
+                <h2>Pronađite nas</h2>
+                <p>Nicola'S se nalazi u srcu Beograda, na kultnoj pešačkoj zoni Kneza Mihaila. Lako smo dostupni javnim prevozom i u blizini smo brojnih kafića i restorana.</p>
+
+                <div class="location-features">
+                    <div class="location-feature">
+                        <h3>🚇 Javni prevoz</h3>
+                        <p>Stanica "Trg Republike" - 2 minuta hoda</p>
+                    </div>
+                    <div class="location-feature">
+                        <h3>🅿️ Parking</h3>
+                        <p>Javni parking u Zelenoj garaži - 5 minuta hoda</p>
+                    </div>
+                    <div class="location-feature">
+                        <h3>🏛️ Orijentir</h3>
+                        <p>Blizu Narodnog pozorišta i Trga Republike</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Nicola'S</h3>
+                    <p>Vaša prodavnica za kvalitetnu mušku i žensku garderobu.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Brzi linkovi</h4>
+                    <ul>
+                        <li><a href="about.html">O nama</a></li>
+                        <li><a href="products.html">Proizvodi</a></li>
+                        <li><a href="contact.html">Kontakt</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Kontakt informacije</h4>
+                    <p>Email: info@nicolas.rs</p>
+                    <p>Telefon: +381 XX XXX XXXX</p>
+                    <p>Adresa: Kneza Mihaila 25, Beograd</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Nicola'S. Sva prava zadržana.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
